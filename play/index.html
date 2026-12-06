@@ -2,50 +2,106 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#ffffff">
-<title>Cone Kids Games</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#72ccff">
+<title>Play · Cone Kids</title>
 <style>
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,sans-serif;color:#0b3474;background:#eaf8ff}
-a{text-decoration:none;color:inherit}.nav{height:68px;background:#fff;display:flex;align-items:center;gap:24px;padding:8px 3%;position:relative;z-index:3;box-shadow:0 2px 8px #0001}
-.logo{font-weight:1000;font-size:clamp(24px,4vw,39px);letter-spacing:-2px;white-space:nowrap}.logo span:nth-child(1){color:#8139db}.logo span:nth-child(2){color:#ff4a9c}.logo span:nth-child(3){color:#ff9d00}.logo span:nth-child(4){color:#53bd38}.logo span:nth-child(5){color:#11aeea}.logo span:nth-child(6){color:#ff3e79}.logo span:nth-child(7){color:#7040d8}.logo span:nth-child(8){color:#ffad00}
-.links{display:flex;align-items:center;justify-content:center;gap:28px;font-weight:800;font-size:14px;flex:1}.links .active{background:#ff9ccc;padding:12px 27px;border-radius:28px}
-.hero{min-height:490px;background:url("/play/hero-cone-kids-v2.webp") center 35%/cover no-repeat;position:relative;display:flex;align-items:flex-start;padding:65px 6%}
-.hero:after{content:"";position:absolute;inset:auto 0 0;height:70px;background:linear-gradient(transparent,#eaf8ff)}
-.sign{position:relative;z-index:1;max-width:410px;text-align:center}.wood{display:inline-block;background:linear-gradient(#b86b21,#874612);color:#fff;border:8px solid #9a571d;border-radius:18px;padding:12px 32px;font-weight:1000;font-size:clamp(42px,7vw,72px);transform:rotate(-5deg);text-shadow:0 5px 0 #62320d;box-shadow:0 8px 0 #693813}
-.tag{margin:32px auto 0;color:white;font-size:clamp(22px,3vw,34px);font-weight:900;line-height:1.12;text-shadow:0 3px 8px #166c80;max-width:280px}
-main{max-width:1180px;margin:auto;padding:25px 18px 50px}.title{text-align:center}.title h1{font-size:clamp(34px,5vw,54px);margin:8px 0 2px}.title p{font-size:21px;margin:0 0 25px}
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{background:white;border-radius:20px;overflow:hidden;box-shadow:0 8px 22px #376b9520;text-align:center;display:flex;flex-direction:column}.art{height:230px;background-size:cover;background-position:center;position:relative}.cone{background-image:url("/play/hero-cone-kids-v2.webp")}.forest{background:linear-gradient(#7fe1ff,#d6f7b7)}.beach{background:linear-gradient(#73ddff,#ffe59b)}.castle{background:linear-gradient(#c799ff,#dff2ff)}.soon:before{content:"?";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:90px;font-weight:1000;color:white;text-shadow:0 5px 15px #172c65}.card h2{font-size:25px;margin:16px 8px 4px}.card p{margin:0 15px 15px;min-height:44px;line-height:1.35}.btn{display:block;margin:auto 18px 18px;border:0;border-radius:30px;padding:14px;font-weight:1000;font-size:20px;color:#fff;background:#ff2678}.disabled{background:#9ba6c9}
-.features{margin-top:25px;background:#fff;border-radius:25px;display:grid;grid-template-columns:repeat(4,1fr);text-align:center;padding:24px 10px}.feat .icon{font-size:43px}.feat b{display:block;font-size:18px;margin:5px}.feat small{font-size:14px}
-.banner{margin-top:25px;border-radius:24px;background:linear-gradient(100deg,#835cf4,#ff5eaa);color:#fff;text-align:center;padding:30px 20px;font-size:clamp(29px,5vw,48px);font-weight:1000;box-shadow:0 8px 22px #653caa33}
-@media(max-width:760px){.nav{height:auto;min-height:60px}.links a:not(.active){display:none}.links{justify-content:flex-end}.links .active{padding:10px 20px}.hero{min-height:420px;background-position:61% center;padding:28px 18px}.sign{max-width:210px}.wood{font-size:38px;padding:9px 18px;border-width:5px}.tag{font-size:20px;margin-top:22px;max-width:170px}.cards{grid-template-columns:1fr 1fr}.art{height:175px}.features{grid-template-columns:1fr 1fr;gap:22px}.card h2{font-size:21px}}
-@media(max-width:430px){.logo{font-size:24px}.hero{min-height:390px;background-position:59% center}.cards{grid-template-columns:1fr}.art{height:245px}.title p{font-size:17px}}
+* { box-sizing: border-box; }
+body { margin: 0; background: linear-gradient(#72ccff 0, #dff5ff 390px, #f9f4ff 735px); color: #280653; font-family: Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+a:focus-visible { outline: 3px solid #7644d6; outline-offset: 4px; }
+nav { padding-top: 12px; }
+.nav-inner, main { width: min(100% - 40px, 1120px); margin: auto; }
+.nav-inner, .nav-links, .page-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.nav-inner { min-height: 58px; padding: 6px clamp(12px, 3vw, 28px); border-radius: 99px; background: #fff; }
+.logo img { display: block; width: clamp(118px, 19vw, 205px); height: auto; }
+.nav-links a { padding: 8px 10px; font-weight: 700; font-size: 14px; }
+.nav-links [aria-current] { background: #ffe1f0; border-radius: 99px; color: #9b0051; }
+main { padding: 22px 0 48px; }
+.hero { display: block; width: 100%; height: auto; border-radius: 24px; box-shadow: 0 10px 30px #2969a12b; }
+.games-panel { position: relative; margin: -5px 0 0; padding: clamp(14px, 3vw, 30px); border-radius: 24px; background: #fffcf4; }
+.page-heading { margin-top: 0; }
+.games .game { border: 2px solid #fff; }
+.game:nth-child(1) .game-info { background: #e7f3ff; }
+.game:nth-child(2) .game-info { background: #eaf8dd; }
+.game:nth-child(3) .game-info { background: #f4eaff; }
+.game:nth-child(4) .game-info { background: #fff0dc; }
+.game:nth-child(5) .game-info { background: #ffeaf3; }
+.game-action { display: inline-block; margin-top: 12px; border-radius: 99px; padding: 7px 12px; background: #c8006b; color: #fff; font-size: 13px; font-weight: 800; }
+.game:hover .game-action { background: #88004c; color: #fff; }
+@media (max-width: 420px) {
+  .hero { border-radius: 14px; }
+  .games-panel { border-radius: 14px; }
+}
+h1, h2, p { margin: 0; }
+h1 { font-size: clamp(32px, 5vw, 52px); letter-spacing: -.045em; }
+.coin-balance { padding: 8px 12px; background: #fff1be; color: #624500; border: 1px solid #ead694; border-radius: 99px; font-weight: 700; font-size: 13px; white-space: nowrap; }
+.games { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 22px; }
+.game { background: #fff; border-radius: 18px; overflow: hidden; border: 1px solid #dde9f5; display: flex; flex-direction: column; box-shadow: 0 5px 16px #1636560c; }
+.game:hover { border-color: #a28bd5; box-shadow: 0 6px 20px #35266420; }
+.game img { display: block; width: 100%; aspect-ratio: 2 / 1; object-fit: contain; background: #eef6ff; }
+.game .pop { background: #dff4c8; }
+.game .christmas { background: #dceeff; }
+
+.game .colouring { background: #fff4dc; }
+.game .dress-up { background: #f3e7ff; }
+.game .kitchen { background: #fff0d9; }
+.game-info { padding: 17px 18px; flex: 1; }
+.game h2 { font-size: clamp(18px, 2.3vw, 23px); line-height: 1.12; }
+.game h2 span { float: right; padding-left: 4px; color: #7041ba; }
+.game p { margin-top: 7px; color: #42235e; font-size: 14px; line-height: 1.4; }
+@media (max-width: 760px) {
+  .games { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .game-info { padding: 12px; }
+}
+@media (max-width: 420px) {
+  .nav-inner, main { width: calc(100% - 24px); }
+  .nav-links { gap: 0; }
+  .nav-links a { padding-inline: 7px; }
+  main { padding-top: 24px; }
+}
+@media (max-width: 350px) {
+  .page-heading { flex-wrap: wrap; }
+  .games { grid-template-columns: 1fr; }
+}
 </style>
 </head>
 <body>
-<nav class="nav">
-  <a class="logo" href="/"><span>C</span><span>O</span><span>N</span><span>E</span> <span>K</span><span>I</span><span>D</span><span>S</span> ⭐</a>
-  <div class="links"><a href="/">Home</a><a href="/#characters">Characters</a><a href="/#videos">Videos</a><a href="/#books">Books</a><a href="/#toys">Toys</a><a class="active" href="/play/">Play</a><a href="/#about">About</a></div>
+<nav aria-label="Main navigation">
+  <div class="nav-inner">
+    <a class="logo" href="/" aria-label="Cone Kids home"><img src="/play/home-wordmark.webp" width="254" height="44" alt=""></a>
+    <div class="nav-links"><a href="/">Home</a><a href="https://www.youtube.com/conekids">Watch</a><a href="/play/" aria-current="page">Play</a></div>
+  </div>
 </nav>
-<section class="hero">
- <div class="sign"><div class="wood">GAMES</div><div class="tag">Play, explore<br>and have fun<br>with the Cone Kids! ♡</div></div>
-</section>
 <main>
- <div class="title"><h1>⭐ Cone Kids Games ⭐</h1><p>Fun games for big imaginations!</p></div>
- <section class="cards">
-   <article class="card"><div class="art cone"></div><h2>Cone Pop</h2><p>Match, pop and play with the Cone Kids!</p><a class="btn" href="/play/cone-pop/?v=coins1">▶ PLAY NOW</a></article>
-<article class="card"><div class="art" style="background-image:url('/play/colouring/assets/daisy-colouring-page.png');background-size:contain;background-position:center;background-repeat:no-repeat;background-color:#fff;"></div><h2>Colouring Pages</h2><p>Print, colour and create with Daisy, Sporty and Mystery!</p><a class="btn" href="/play/colouring/?v=coins1">START COLOURING</a></article>
-   <article class="card"><div class="art" style="background-image:url('/play/halloween-jigsaws/assets/daisy-christmas.webp');"></div><h2>Christmas Jigsaw</h2><p>Piece together Daisy, Sporty and Mystery’s Christmas adventures!</p><a class="btn" href="/play/halloween-jigsaws/?v=coins1">🎄 PLAY JIGSAW</a></article>
-   <article class="card"><div class="art" style="background-image:url('/play/dress-up/assets/daisy.png'),linear-gradient(#e9d7ff,#ffe4ec);background-size:contain,cover;background-repeat:no-repeat;background-position:center;"></div><h2>Cone Kids Dress Up</h2><p>Mix, match and dress up Daisy, Sporty and Mystery!</p><a class="btn" href="/play/dress-up/?v=coins1">✨ DRESS UP</a></article>
-   <article class="card"><div class="art" style="background-image:url('/play/kitchen/cover.svg?v=2');background-color:#fff0d9;background-size:contain;background-repeat:no-repeat;"></div><h2>Cone Valley Kitchen</h2><p>Mix, bake and decorate cupcakes. Try optional orders for bonus coins!</p><a class="btn" href="/play/kitchen/?v=coins1">🧁 LET’S BAKE</a></article>
- </section>
- <section class="features">
-  <div class="feat"><div class="icon">🎮</div><b>PLAY</b><small>Fun and easy<br>games for everyone</small></div>
-  <div class="feat"><div class="icon">💡</div><b>EXPLORE</b><small>Discover new worlds<br>and characters</small></div>
-  <div class="feat"><div class="icon">⭐</div><b>COLLECT</b><small>Unlock surprises<br>and achievements</small></div>
-  <div class="feat"><div class="icon">💗</div><b>HAVE FUN</b><small>New games<br>coming soon!</small></div>
- </section>
- <div class="banner">✨ More games coming soon! ⭐</div>
+  <img class="hero" src="/play/hero-cone-kids-v2.webp" width="1804" height="872" alt="Daisy, Sporty and Mystery welcome you to play in Cone Valley.">
+  <div class="games-panel">
+  <div class="page-heading">
+    <h1>Choose a game</h1>
+    <div class="coin-balance"><span aria-hidden="true">🪙</span> <span data-cone-coins-balance>0</span> Cone Coins</div>
+  </div>
+  <section class="games">
+    <a class="game" href="/play/halloween-jigsaws/?v=coins1">
+      <img class="christmas" src="/play/halloween-jigsaws/assets/daisy-christmas.webp" alt="">
+      <div class="game-info"><h2>Christmas Jigsaw</h2><p>Piece together Christmas scenes with the Cone Kids.</p><span class="game-action">Play jigsaw <span aria-hidden="true">→</span></span></div>
+    </a>
+    <a class="game" href="/play/cone-pop/?v=coins1">
+      <img class="pop" src="/play/cone-pop-card.webp" alt="">
+      <div class="game-info"><h2>Cone Pop</h2><p>Match three and pop your way through 50 levels.</p><span class="game-action">Play Cone Pop <span aria-hidden="true">→</span></span></div>
+    </a>
+    <a class="game" href="/play/dress-up/?v=coins1">
+      <img class="dress-up" src="/play/dress-up/assets/daisy.png" alt="">
+      <div class="game-info"><h2>Cone Kids Dress Up</h2><p>Mix and match outfits for Daisy, Sporty and Mystery.</p><span class="game-action">Dress up <span aria-hidden="true">→</span></span></div>
+    </a>
+    <a class="game" href="/play/kitchen/?v=coins1">
+      <img class="kitchen" src="/play/kitchen/cover.svg?v=2" alt="">
+      <div class="game-info"><h2>Cone Valley Kitchen</h2><p>Mix, bake and decorate cupcakes.</p><span class="game-action">Start baking <span aria-hidden="true">→</span></span></div>
+    </a>
+    <a class="game" href="/play/colouring/?v=coins1">
+      <img class="colouring" src="/play/colouring/assets/daisy-colouring-page.png" alt="">
+      <div class="game-info"><h2>Colouring Pages</h2><p>Colour your favourite characters or print a page.</p><span class="game-action">Start colouring <span aria-hidden="true">→</span></span></div>
+    </a>
+  </section>
+  </div>
 </main>
 <script src="/play/shared/cone-coins.js?v=1"></script><script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"ecd15a050bbf453b8a7b44e8aaf2e507"}'></script></body></html>
-
